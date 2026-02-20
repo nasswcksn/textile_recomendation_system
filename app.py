@@ -12,7 +12,7 @@ import matplotlib.pyplot as plt
 @st.cache_data
 def load_data():
     try:
-        data = pd.read_csv('textile_data2.txt.csv')
+        data = pd.read_csv('Textile_data2.txt.csv')
     except FileNotFoundError:
         st.error("File tidak ditemukan!")
         return None
